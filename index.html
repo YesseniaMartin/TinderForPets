@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tinder for Pets</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">Tinder for pets</p>
+        <h1>Find your perfect new best friend.</h1>
+        <p class="hero-copy">
+          Swipe through adorable companions and discover the pet that feels like home.
+        </p>
+      </header>
+
+      <section class="deck-panel" aria-live="polite">
+        <div class="status-bar">
+          <span id="counter">0 / 0</span>
+          <span id="statusText">Loading adorable pets…</span>
+        </div>
+
+        <div id="deck" class="deck"></div>
+
+        <div class="actions">
+          <button id="passBtn" class="action-btn pass" type="button">✕ Pass</button>
+          <button id="likeBtn" class="action-btn like" type="button">♥ Like</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
